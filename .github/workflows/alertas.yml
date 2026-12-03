@@ -26,7 +26,7 @@ jobs:
       uses: actions/checkout@v4
       with:
         ref: ${{ github.ref_name }}
-        fetch-depth: 10
+        fetch-depth: 0
         token: ${{ secrets.GITHUB_TOKEN }}
 
     - name: Configurar Python
@@ -66,19 +66,23 @@ jobs:
             exit 1
           fi
 
-          git add -f Acciones_estado_alertas.json mis_compras.json "Negocios Acciones/Acciones_estado_alertas.json" "Negocios Acciones/mis_compras.json" 2>/dev/null || true
+          for f in Acciones_estado_alertas.json mis_compras.json "Negocios Acciones/Acciones_estado_alertas.json" "Negocios Acciones/mis_compras.json"; do
+            if [ -f "$f" ]; then
+              git add -f "$f"
+            fi
+          done
           if ! git diff --staged --quiet; then
             git commit -m "update: sincronizar estado de alertas acciones [skip ci]" || true
-            git fetch origin "$BRANCH_NAME" --depth=20 || true
-            git pull --rebase --autostash origin "$BRANCH_NAME" || true
+            git fetch origin "$BRANCH_NAME" || true
+            git pull --rebase --autostash origin "$BRANCH_NAME" || { git rebase --abort 2>/dev/null || true; }
             for intento in 1 2 3; do
               if git push origin "HEAD:$BRANCH_NAME"; then
                 echo "✅ Estado de alertas acciones sincronizado ($BRANCH_NAME)."
                 break
               else
                 echo "⚠️ Reintento $intento/3: sincronizando rama $BRANCH_NAME..."
-                git fetch origin "$BRANCH_NAME" --depth=20 || true
-                git pull --rebase --autostash origin "$BRANCH_NAME" || true
+                git fetch origin "$BRANCH_NAME" || true
+                git pull --rebase --autostash origin "$BRANCH_NAME" || { git rebase --abort 2>/dev/null || true; }
                 sleep 2
               fi
             done
