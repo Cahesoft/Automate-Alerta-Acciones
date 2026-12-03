@@ -225,6 +225,16 @@
             "fecha_inicio": "03/12/2026",
             "fecha_hora": "03/12/2026 15:46:00",
             "score": 80
+        },
+        "CRWD": {
+            "ticker": "CRWD",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 271.6199951171875,
+            "precio_alerta": 271.6199951171875,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 16:00:56",
+            "score": 80
         }
     },
     "portafolio_ventas": {
