@@ -39,12 +39,13 @@
             "fecha_inicio": "11/09/2026",
             "precio_inicio": 433.3099060058594,
             "cambio_inicio_pct": 1.2335367244399507,
-            "score": 85,
+            "score": 80,
             "precio_actual": 433.3099060058594,
             "ultima_notificacion": "2026-09-11 11:44:43",
-            "fecha_hora": "18/10/2026 13:02:33",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2
+            "fecha_hora": "03/12/2026 15:45:58",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 373.989990234375
         },
         "APP": {
             "fecha_inicio": "11/09/2026",
@@ -133,10 +134,11 @@
         "COIN": {
             "precio_inicio": 172.11000061035156,
             "fecha_inicio": "16/09/2026",
-            "fecha_hora": "2026-09-16 02:26:40",
-            "score": 85,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2
+            "fecha_hora": "03/12/2026 15:46:00",
+            "score": 80,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 96.65989685058594
         },
         "JPM": {
             "precio_inicio": 352.489990234375,
@@ -181,10 +183,11 @@
         "MSTR": {
             "precio_inicio": 136.8300018310547,
             "fecha_inicio": "17/10/2026",
-            "fecha_hora": "18/10/2026 13:02:33",
-            "score": 95,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2
+            "fecha_hora": "03/12/2026 15:46:01",
+            "score": 80,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 70.79499816894531
         },
         "NVDA": {
             "precio_inicio": 214.1300048828125,
@@ -201,6 +204,26 @@
             "score": 85,
             "tipo_oportunidad": "COMPRA_EXPONENCIAL",
             "nivel_prioridad": 2
+        },
+        "AVGO": {
+            "ticker": "AVGO",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 342.3200988769531,
+            "precio_alerta": 342.3200988769531,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 15:45:59",
+            "score": 80
+        },
+        "GOOGL": {
+            "ticker": "GOOGL",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 290.9700012207031,
+            "precio_alerta": 290.9700012207031,
+            "fecha_inicio": "03/12/2026",
+            "fecha_hora": "03/12/2026 15:46:00",
+            "score": 80
         }
     },
     "portafolio_ventas": {
