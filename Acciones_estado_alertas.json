@@ -200,10 +200,11 @@
         "QCOM": {
             "precio_inicio": 172.11000061035156,
             "fecha_inicio": "17/10/2026",
-            "fecha_hora": "18/10/2026 13:02:33",
-            "score": 85,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2
+            "fecha_hora": "03/12/2026 15:55:56",
+            "score": 80,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 168.74000549316406
         },
         "AVGO": {
             "ticker": "AVGO",
