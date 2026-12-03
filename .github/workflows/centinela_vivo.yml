@@ -1,0 +1,42 @@
+name: BOTCDA Centinela Vivo (Acciones Wall Street)
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: botcda-centinela-vivo-acciones
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  centinela-vivo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 58
+
+    steps:
+    - name: Descargar Codigo (Ligero)
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
+
+    - name: Ejecutar Centinela Vivo Acciones (Wall Street + Pulso 1m sin spam)
+      env:
+        TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        GH_PAT_RELAY: ${{ secrets.BOTCDA_GITHUB_TOKEN }}
+        GITHUB_REPOSITORY: ${{ github.repository }}
+        GITHUB_REF_NAME: ${{ github.ref_name }}
+      run: |
+        if [ -f "centinela_vivo_acciones.py" ]; then
+          python3 centinela_vivo_acciones.py
+        elif [ -f "Negocios Acciones/centinela_vivo_acciones.py" ]; then
+          python3 "Negocios Acciones/centinela_vivo_acciones.py"
+        else
+          echo "Error: No se encontro centinela_vivo_acciones.py"
+          exit 1
+        fi
+

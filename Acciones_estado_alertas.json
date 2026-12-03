@@ -1,0 +1,210 @@
+{
+    "limites": [
+        "AAPL_venta",
+        "GOOGL_compra",
+        "SPCX_compra",
+        "MSFT_venta",
+        "TSLA_compra",
+        "SPY_venta",
+        "AMZN_venta",
+        "DXYZ_venta",
+        "NVDA_venta"
+    ],
+    "radar_ia": {
+        "ANET": {
+            "fecha_hora": "2026-08-23 04:05:57",
+            "score": 85,
+            "precio": 188.64999389648438,
+            "senal": "🔥 COMPRA FUERTE (Oportunidad Clave)",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "AI": {
+            "fecha_hora": "2026-08-23 04:05:58",
+            "score": 85,
+            "precio": 10.300000190734863,
+            "senal": "🔥 COMPRA FUERTE (Oportunidad Clave)",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "SOUN": {
+            "fecha_hora": "2026-08-23 04:06:00",
+            "score": 75,
+            "precio": 7.320000171661377,
+            "senal": "✅ COMPRA TEMPRANA (Entrada Favorable)",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "TSM": {
+            "fecha_inicio": "11/09/2026",
+            "precio_inicio": 433.3099060058594,
+            "cambio_inicio_pct": 1.2335367244399507,
+            "score": 85,
+            "precio_actual": 433.3099060058594,
+            "ultima_notificacion": "2026-09-11 11:44:43",
+            "fecha_hora": "18/10/2026 13:02:33",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "APP": {
+            "fecha_inicio": "11/09/2026",
+            "precio_inicio": 321.3800048828125,
+            "cambio_inicio_pct": 2.190853401503395,
+            "score": 98,
+            "precio_actual": 321.3800048828125,
+            "ultima_notificacion": "2026-09-11 11:44:43",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "VST": {
+            "fecha_hora": "2026-08-23 04:39:07",
+            "score": 85,
+            "precio": 136.2100067138672,
+            "senal": "🔥 COMPRA FUERTE (Oportunidad Clave)",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "CEG": {
+            "fecha_hora": "2026-08-23 04:39:09",
+            "score": 75,
+            "precio": 272.8800048828125,
+            "senal": "✅ COMPRA TEMPRANA (Entrada Favorable)",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "LMT": {
+            "fecha_hora": "2026-08-23 04:39:11",
+            "score": 75,
+            "precio": 563.5700073242188,
+            "senal": "✅ COMPRA TEMPRANA (Entrada Favorable)",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "RTX": {
+            "fecha_hora": "2026-08-23 04:39:12",
+            "score": 75,
+            "precio": 209.91000366210938,
+            "senal": "✅ COMPRA TEMPRANA (Entrada Favorable)",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "ISRG": {
+            "fecha_hora": "2026-09-11 19:07:57",
+            "score": 75,
+            "precio": 378.80999755859375,
+            "senal": "✅ COMPRA TEMPRANA (Entrada Favorable)",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "CAT": {
+            "fecha_inicio": "11/09/2026",
+            "precio_inicio": 823.0,
+            "cambio_inicio_pct": 2.236024844720497,
+            "score": 98,
+            "precio_actual": 823.0,
+            "ultima_notificacion": "2026-09-11 11:44:44",
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "OXY": {
+            "precio_inicio": 61.459999084472656,
+            "fecha_inicio": "11/09/2026",
+            "fecha_hora": "2026-09-11 21:03:15",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "XOM": {
+            "precio_inicio": 165.99000549316406,
+            "fecha_inicio": "11/09/2026",
+            "fecha_hora": "2026-09-11 21:03:15",
+            "score": 77,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "ASML": {
+            "precio_inicio": 1591.47998046875,
+            "fecha_inicio": "16/09/2026",
+            "fecha_hora": "2026-09-17 02:27:20",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "COIN": {
+            "precio_inicio": 172.11000061035156,
+            "fecha_inicio": "16/09/2026",
+            "fecha_hora": "2026-09-16 02:26:40",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "JPM": {
+            "precio_inicio": 352.489990234375,
+            "fecha_inicio": "16/09/2026",
+            "fecha_hora": "2026-09-16 02:26:41",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "COST": {
+            "precio_inicio": 901.3499755859375,
+            "fecha_inicio": "16/09/2026",
+            "fecha_hora": "2026-09-16 02:26:42",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "GE": {
+            "precio_inicio": 307.04998779296875,
+            "fecha_inicio": "16/09/2026",
+            "fecha_hora": "2026-09-17 02:27:19",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "AMD": {
+            "precio_inicio": 512.5,
+            "fecha_inicio": "17/09/2026",
+            "fecha_hora": "18/10/2026 13:02:33",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "MSFT": {
+            "precio_inicio": 490.29998779296875,
+            "fecha_inicio": "17/09/2026",
+            "fecha_hora": "2026-09-17 02:27:21",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1
+        },
+        "MSTR": {
+            "precio_inicio": 136.8300018310547,
+            "fecha_inicio": "17/10/2026",
+            "fecha_hora": "18/10/2026 13:02:33",
+            "score": 95,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "NVDA": {
+            "precio_inicio": 214.1300048828125,
+            "fecha_inicio": "17/10/2026",
+            "fecha_hora": "18/10/2026 13:02:33",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        },
+        "QCOM": {
+            "precio_inicio": 172.11000061035156,
+            "fecha_inicio": "17/10/2026",
+            "fecha_hora": "18/10/2026 13:02:33",
+            "score": 85,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2
+        }
+    },
+    "portafolio_ventas": {
+        "NVDA_target_1_118.5": "2026-08-23 04:06:05",
+        "NVDA_target_2_118.5": "2026-08-23 04:06:06"
+    }
+}

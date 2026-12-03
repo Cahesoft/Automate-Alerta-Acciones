@@ -1,0 +1,20 @@
+{
+    "compras": [
+        {
+            "ticker": "NVDA",
+            "nombre": "NVIDIA Corporation",
+            "precio_compra": 118.5,
+            "fecha_compra": "2026-08-20",
+            "cantidad": 10,
+            "target_1_pct": 12.0,
+            "target_2_pct": 25.0,
+            "target_3_pct": 40.0,
+            "target_4_pct": 60.0,
+            "target_5_pct": 80.0,
+            "target_6_pct": 100.0,
+            "stop_loss_pct": 7.0,
+            "activo": false,
+            "alertas_enviadas": []
+        }
+    ]
+}

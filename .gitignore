@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+telegram_credenciales.txt
+credenciales_telegram.txt
+credenciales_binance.txt
+.env
