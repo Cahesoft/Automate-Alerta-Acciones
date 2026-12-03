@@ -1,9 +1,12 @@
 name: Monitoreo Alertas Acciones y Radar IA
+run-name: "📈 Monitoreo Alertas Acciones (Ciclo 5m Automático • ${{ github.event_name }})"
 
 on:
   schedule:
-    # Se ejecuta automaticamente cada 5 minutos (:04, :09, :14... evitando congestion :00)
-    - cron: '4-59/5 * * * *'
+    # Respaldo automatico horario por si el auto-relevo 5m se detiene
+    - cron: '47 * * * *'
+  repository_dispatch:
+    types: [monitoreo-acciones-5m]
   workflow_dispatch: # Permite ejecutar manualmente desde GitHub Web
 
 concurrency:
@@ -13,76 +16,104 @@ concurrency:
 jobs:
   check-prices-and-radar:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 55
     permissions:
       contents: write
+      actions: write
 
     steps:
     - name: Descargar Codigo
       uses: actions/checkout@v4
       with:
         ref: ${{ github.ref_name }}
-        fetch-depth: 0
+        fetch-depth: 10
+        token: ${{ secrets.GITHUB_TOKEN }}
 
     - name: Configurar Python
       uses: actions/setup-python@v5
       with:
         python-version: '3.11'
 
-    - name: Instalar Dependencias
+    - name: Instalar Dependencias (1 vez por bloque 45m)
       run: |
-        python -m pip install --upgrade pip
-        pip install yfinance requests openpyxl
+        pip install -q yfinance requests openpyxl
 
-    - name: Ejecutar Bot de Alertas Acciones (4 Pilares Wall Street)
+    - name: Ejecutar Ciclos de Alertas Acciones cada 5 min (Bloque 45m)
       env:
         TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       run: |
-        if [ -f "Acciones_bot_alerta.py" ]; then
-          python -c "from Acciones_bot_alerta import ejecutar_ciclo_alertas_github; ejecutar_ciclo_alertas_github()"
-        elif [ -d "Negocios Acciones" ] && [ -f "Negocios Acciones/Acciones_bot_alerta.py" ]; then
-          cd "Negocios Acciones"
-          python -c "from Acciones_bot_alerta import ejecutar_ciclo_alertas_github; ejecutar_ciclo_alertas_github()"
-        else
-          echo "Error: No se encontro Acciones_bot_alerta.py"
-          exit 1
-        fi
-
-    - name: Guardar Estado de Alertas (Persistencia Anti-Spam)
-      if: always()
-      run: |
         git config --global user.name 'github-actions[bot]'
         git config --global user.email 'github-actions[bot]@users.noreply.github.com'
         git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
-        
-        # Agregar archivos JSON de estado y compras tanto en raiz como en subcarpeta
-        git add -f Acciones_estado_alertas.json mis_compras.json "Negocios Acciones/Acciones_estado_alertas.json" "Negocios Acciones/mis_compras.json" 2>/dev/null || true
-        
-        # Si hay cambios en el estado, confirmar y subir
-        if ! git diff --staged --quiet; then
-          echo "Detectados cambios en el estado de alertas acciones. Guardando y subiendo a GitHub..."
-          git commit -m "update: sincronizar estado de alertas acciones [skip ci]"
-          BRANCH_NAME="${{ github.ref_name }}"
-          if [ -z "$BRANCH_NAME" ]; then
-            BRANCH_NAME="main"
+        BRANCH_NAME="${{ github.ref_name }}"
+        if [ -z "$BRANCH_NAME" ]; then
+          BRANCH_NAME="main"
+        fi
+
+        for ciclo in 1 2 3 4 5 6 7 8 9; do
+          START_TS=$(date +%s)
+          echo "================================================================"
+          echo "📈 [ACCIONES CICLO $ciclo/9] $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+          echo "================================================================"
+
+          if [ -f "Acciones_bot_alerta.py" ]; then
+            python -c "from Acciones_bot_alerta import ejecutar_ciclo_alertas_github; ejecutar_ciclo_alertas_github()" || true
+          elif [ -d "Negocios Acciones" ] && [ -f "Negocios Acciones/Acciones_bot_alerta.py" ]; then
+            (cd "Negocios Acciones" && python -c "from Acciones_bot_alerta import ejecutar_ciclo_alertas_github; ejecutar_ciclo_alertas_github()") || true
+          else
+            echo "Error: No se encontro Acciones_bot_alerta.py"
+            exit 1
           fi
-          git pull --rebase --autostash origin "$BRANCH_NAME" || true
-          PUSH_OK=false
-          for intento in 1 2 3; do
-            if git push origin "HEAD:$BRANCH_NAME"; then
-              echo "✅ Estado de alertas acciones guardado y sincronizado exitosamente en GitHub ($BRANCH_NAME)."
-              PUSH_OK=true
-              break
-            else
-              echo "⚠️ Reintento $intento/3: sincronizando rama $BRANCH_NAME antes de push..."
-              git pull --rebase --autostash origin "$BRANCH_NAME" || true
-              sleep 2
+
+          git add -f Acciones_estado_alertas.json mis_compras.json "Negocios Acciones/Acciones_estado_alertas.json" "Negocios Acciones/mis_compras.json" 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "update: sincronizar estado de alertas acciones [skip ci]" || true
+            git fetch origin "$BRANCH_NAME" --depth=20 || true
+            git pull --rebase --autostash origin "$BRANCH_NAME" || true
+            for intento in 1 2 3; do
+              if git push origin "HEAD:$BRANCH_NAME"; then
+                echo "✅ Estado de alertas acciones sincronizado ($BRANCH_NAME)."
+                break
+              else
+                echo "⚠️ Reintento $intento/3: sincronizando rama $BRANCH_NAME..."
+                git fetch origin "$BRANCH_NAME" --depth=20 || true
+                git pull --rebase --autostash origin "$BRANCH_NAME" || true
+                sleep 2
+              fi
+            done
+          else
+            echo "Sin cambios en Acciones_estado_alertas.json."
+          fi
+
+          if [ "$ciclo" -lt 9 ]; then
+            END_TS=$(date +%s)
+            ELAPSED=$((END_TS - START_TS))
+            SLEEP_S=$((300 - ELAPSED))
+            if [ "$SLEEP_S" -lt 15 ]; then
+              SLEEP_S=15
             fi
-          done
-          if [ "$PUSH_OK" != "true" ]; then
-            echo "❌ No se pudo sincronizar el estado de acciones tras 3 intentos."
+            echo "⏳ Esperando ${SLEEP_S}s para el siguiente escaneo Acciones (ciclo $((ciclo + 1))/9)..."
+            sleep "$SLEEP_S"
           fi
-        else
-          echo "No hay cambios en el estado de alertas para guardar."
+        done
+
+    - name: Auto-Relevo Automatico Siguiente Bloque (45m)
+      if: ${{ !cancelled() }}
+      env:
+        RELAY_TOKEN: ${{ secrets.BOTCDA_GITHUB_TOKEN }}
+      run: |
+        if [ -z "$RELAY_TOKEN" ]; then
+          echo "⚠️ BOTCDA_GITHUB_TOKEN no configurado; el respaldo cron horario continuara."
+          exit 0
+        fi
+        HTTP_CODE=$(curl -s -o /tmp/relay_resp.txt -w "%{http_code}" -X POST \
+          -H "Accept: application/vnd.github+json" \
+          -H "Authorization: Bearer $RELAY_TOKEN" \
+          -H "X-GitHub-Api-Version: 2022-11-28" \
+          "https://api.github.com/repos/${{ github.repository }}/dispatches" \
+          -d '{"event_type":"monitoreo-acciones-5m"}')
+        echo "🔁 Auto-relevo monitoreo-acciones-5m -> HTTP $HTTP_CODE"
+        if [ "$HTTP_CODE" != "204" ] && [ "$HTTP_CODE" != "200" ]; then
+          cat /tmp/relay_resp.txt || true
         fi

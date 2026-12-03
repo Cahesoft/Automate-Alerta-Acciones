@@ -1,6 +1,9 @@
 name: BOTCDA Centinela Vivo (Acciones Wall Street)
+run-name: "🛡️ BOTCDA Centinela Vivo (Wall Street • ${{ github.event_name == 'repository_dispatch' && 'Auto-Relevo Automático 50m' || 'Activado por BOTCDA' }})"
 
 on:
+  repository_dispatch:
+    types: [centinela-auto-relevo]
   workflow_dispatch:
 
 concurrency:
@@ -39,4 +42,3 @@ jobs:
           echo "Error: No se encontro centinela_vivo_acciones.py"
           exit 1
         fi
-
