@@ -110,10 +110,11 @@
         "OXY": {
             "precio_inicio": 61.459999084472656,
             "fecha_inicio": "11/09/2026",
-            "fecha_hora": "2026-09-11 21:03:15",
-            "score": 85,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2
+            "fecha_hora": "04/12/2026 11:24:07",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 54.06999969482422
         },
         "XOM": {
             "precio_inicio": 165.99000549316406,
