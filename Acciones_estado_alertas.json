@@ -297,6 +297,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 10:08:09",
             "score": 80
+        },
+        "TSLA": {
+            "ticker": "TSLA",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 408.94000244140625,
+            "precio_alerta": 408.94000244140625,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 15:27:17",
+            "score": 75
         }
     },
     "portafolio_ventas": {
