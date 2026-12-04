@@ -286,6 +286,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 09:43:08",
             "score": 75
+        },
+        "META": {
+            "ticker": "META",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 631.5921020507812,
+            "precio_alerta": 631.5921020507812,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 10:08:09",
+            "score": 80
         }
     },
     "portafolio_ventas": {
