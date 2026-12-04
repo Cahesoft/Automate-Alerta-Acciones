@@ -235,6 +235,46 @@
             "fecha_inicio": "03/12/2026",
             "fecha_hora": "03/12/2026 16:00:56",
             "score": 80
+        },
+        "UNH": {
+            "ticker": "UNH",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 370.54998779296875,
+            "precio_alerta": 370.54998779296875,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 09:33:09",
+            "score": 80
+        },
+        "SPY": {
+            "ticker": "SPY",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 735.7982177734375,
+            "precio_alerta": 735.7982177734375,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 09:33:10",
+            "score": 80
+        },
+        "QQQ": {
+            "ticker": "QQQ",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 663.47998046875,
+            "precio_alerta": 663.47998046875,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 09:33:10",
+            "score": 80
+        },
+        "AMZN": {
+            "ticker": "AMZN",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 259.25311279296875,
+            "precio_alerta": 259.25311279296875,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 09:33:10",
+            "score": 75
         }
     },
     "portafolio_ventas": {
