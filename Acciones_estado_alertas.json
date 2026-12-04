@@ -143,10 +143,11 @@
         "JPM": {
             "precio_inicio": 352.489990234375,
             "fecha_inicio": "16/09/2026",
-            "fecha_hora": "2026-09-16 02:26:41",
-            "score": 85,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2
+            "fecha_hora": "04/12/2026 09:38:09",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 321.0799865722656
         },
         "COST": {
             "precio_inicio": 901.3499755859375,
