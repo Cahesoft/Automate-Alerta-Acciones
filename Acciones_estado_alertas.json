@@ -276,6 +276,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 09:33:10",
             "score": 75
+        },
+        "LLY": {
+            "ticker": "LLY",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 1415.64501953125,
+            "precio_alerta": 1415.64501953125,
+            "fecha_inicio": "04/12/2026",
+            "fecha_hora": "04/12/2026 09:43:08",
+            "score": 75
         }
     },
     "portafolio_ventas": {
