@@ -307,6 +307,16 @@
             "fecha_inicio": "04/12/2026",
             "fecha_hora": "04/12/2026 15:27:17",
             "score": 75
+        },
+        "WMT": {
+            "ticker": "WMT",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 126.37000274658203,
+            "precio_alerta": 126.37000274658203,
+            "fecha_inicio": "07/12/2026",
+            "fecha_hora": "07/12/2026 10:02:27",
+            "score": 75
         }
     },
     "portafolio_ventas": {
