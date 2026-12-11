@@ -153,10 +153,11 @@
         "COST": {
             "precio_inicio": 901.3499755859375,
             "fecha_inicio": "16/09/2026",
-            "fecha_hora": "2026-09-16 02:26:42",
-            "score": 85,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2
+            "fecha_hora": "11/12/2026 09:50:30",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 1061.52001953125
         },
         "GE": {
             "precio_inicio": 307.04998779296875,
