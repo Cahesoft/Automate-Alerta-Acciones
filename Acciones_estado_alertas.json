@@ -195,10 +195,11 @@
         "NVDA": {
             "precio_inicio": 214.1300048828125,
             "fecha_inicio": "17/10/2026",
-            "fecha_hora": "18/10/2026 13:02:33",
-            "score": 85,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2
+            "fecha_hora": "15/12/2026 20:00:13",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": NaN
         },
         "QCOM": {
             "precio_inicio": 172.11000061035156,
