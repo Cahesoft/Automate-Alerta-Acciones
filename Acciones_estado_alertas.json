@@ -329,6 +329,16 @@
             "fecha_inicio": "10/12/2026",
             "fecha_hora": "10/12/2026 21:36:46",
             "score": 75
+        },
+        "V": {
+            "ticker": "V",
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_inicio": 415.0,
+            "precio_alerta": 415.0,
+            "fecha_inicio": "16/12/2026",
+            "fecha_hora": "16/12/2026 09:34:14",
+            "score": 75
         }
     },
     "portafolio_ventas": {
