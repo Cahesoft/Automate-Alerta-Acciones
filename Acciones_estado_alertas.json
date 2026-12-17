@@ -275,13 +275,13 @@
         },
         "AMZN": {
             "ticker": "AMZN",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 259.25311279296875,
-            "precio_alerta": 259.25311279296875,
+            "precio_alerta": 259.42999267578125,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "04/12/2026 09:33:10",
-            "score": 75
+            "fecha_hora": "17/12/2026 17:04:01",
+            "score": 90
         },
         "LLY": {
             "ticker": "LLY",
