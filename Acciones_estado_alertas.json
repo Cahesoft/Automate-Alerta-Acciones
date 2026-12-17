@@ -180,10 +180,11 @@
         "MSFT": {
             "precio_inicio": 490.29998779296875,
             "fecha_inicio": "17/09/2026",
-            "fecha_hora": "2026-09-17 02:27:21",
-            "score": 75,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1
+            "fecha_hora": "17/12/2026 16:18:05",
+            "score": 95,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 439.20001220703125
         },
         "MSTR": {
             "precio_inicio": 136.8300018310547,
