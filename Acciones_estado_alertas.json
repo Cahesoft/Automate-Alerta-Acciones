@@ -206,11 +206,11 @@
         "QCOM": {
             "precio_inicio": 172.11000061035156,
             "fecha_inicio": "17/10/2026",
-            "fecha_hora": "03/12/2026 15:55:56",
-            "score": 80,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 168.74000549316406
+            "fecha_hora": "17/12/2026 16:03:06",
+            "score": 98,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 168.00999450683594
         },
         "AVGO": {
             "ticker": "AVGO",
@@ -324,13 +324,13 @@
         },
         "AAPL": {
             "ticker": "AAPL",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 341.42999267578125,
-            "precio_alerta": 341.42999267578125,
+            "precio_alerta": 328.7300109863281,
             "fecha_inicio": "10/12/2026",
-            "fecha_hora": "10/12/2026 21:36:46",
-            "score": 75
+            "fecha_hora": "17/12/2026 16:03:07",
+            "score": 95
         },
         "V": {
             "ticker": "V",
