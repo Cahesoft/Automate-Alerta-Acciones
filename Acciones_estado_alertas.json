@@ -180,11 +180,11 @@
         "MSFT": {
             "precio_inicio": 490.29998779296875,
             "fecha_inicio": "17/09/2026",
-            "fecha_hora": "17/12/2026 16:18:05",
-            "score": 95,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 439.20001220703125
+            "fecha_hora": "17/12/2026 20:00:37",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": NaN
         },
         "MSTR": {
             "precio_inicio": 136.8300018310547,
@@ -207,11 +207,11 @@
         "QCOM": {
             "precio_inicio": 172.11000061035156,
             "fecha_inicio": "17/10/2026",
-            "fecha_hora": "17/12/2026 16:03:06",
-            "score": 98,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 168.00999450683594
+            "fecha_hora": "17/12/2026 20:00:37",
+            "score": 75,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": NaN
         },
         "AVGO": {
             "ticker": "AVGO",
@@ -325,13 +325,13 @@
         },
         "AAPL": {
             "ticker": "AAPL",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 341.42999267578125,
-            "precio_alerta": 328.7300109863281,
+            "precio_alerta": NaN,
             "fecha_inicio": "10/12/2026",
-            "fecha_hora": "17/12/2026 16:03:07",
-            "score": 95
+            "fecha_hora": "17/12/2026 20:00:37",
+            "score": 75
         },
         "V": {
             "ticker": "V",
