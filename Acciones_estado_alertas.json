@@ -255,13 +255,13 @@
         },
         "SPY": {
             "ticker": "SPY",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 735.7982177734375,
-            "precio_alerta": 718.280029296875,
+            "precio_alerta": 719.0800170898438,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "17/12/2026 15:58:07",
-            "score": 90
+            "fecha_hora": "18/12/2026 09:48:54",
+            "score": 80
         },
         "QQQ": {
             "ticker": "QQQ",
