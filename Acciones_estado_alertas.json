@@ -154,11 +154,11 @@
         "COST": {
             "precio_inicio": 901.3499755859375,
             "fecha_inicio": "16/09/2026",
-            "fecha_hora": "11/12/2026 09:50:30",
-            "score": 75,
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
-            "precio_alerta": 1061.52001953125
+            "fecha_hora": "18/12/2026 16:03:09",
+            "score": 95,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
+            "precio_alerta": 1041.02001953125
         },
         "GE": {
             "precio_inicio": 307.04998779296875,
@@ -225,13 +225,13 @@
         },
         "GOOGL": {
             "ticker": "GOOGL",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 290.9700012207031,
-            "precio_alerta": 290.9700012207031,
+            "precio_alerta": 282.489990234375,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "03/12/2026 15:46:00",
-            "score": 80
+            "fecha_hora": "18/12/2026 16:03:08",
+            "score": 98
         },
         "CRWD": {
             "ticker": "CRWD",
@@ -305,23 +305,23 @@
         },
         "TSLA": {
             "ticker": "TSLA",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 408.94000244140625,
-            "precio_alerta": 408.94000244140625,
+            "precio_alerta": 393.3299865722656,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "04/12/2026 15:27:17",
-            "score": 75
+            "fecha_hora": "18/12/2026 16:03:08",
+            "score": 95
         },
         "WMT": {
             "ticker": "WMT",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 126.37000274658203,
-            "precio_alerta": 126.37000274658203,
+            "precio_alerta": 121.77999877929688,
             "fecha_inicio": "07/12/2026",
-            "fecha_hora": "07/12/2026 10:02:27",
-            "score": 75
+            "fecha_hora": "18/12/2026 16:03:09",
+            "score": 95
         },
         "AAPL": {
             "ticker": "AAPL",
