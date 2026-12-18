@@ -325,13 +325,13 @@
         },
         "AAPL": {
             "ticker": "AAPL",
-            "tipo_oportunidad": "COMPRA_TEMPRANA",
-            "nivel_prioridad": 1,
+            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
+            "nivel_prioridad": 2,
             "precio_inicio": 341.42999267578125,
-            "precio_alerta": 328.5799865722656,
+            "precio_alerta": 337.2749938964844,
             "fecha_inicio": "10/12/2026",
-            "fecha_hora": "18/12/2026 09:33:55",
-            "score": 75
+            "fecha_hora": "18/12/2026 15:42:42",
+            "score": 95
         },
         "V": {
             "ticker": "V",
