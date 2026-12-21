@@ -225,13 +225,13 @@
         },
         "GOOGL": {
             "ticker": "GOOGL",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 290.9700012207031,
-            "precio_alerta": 282.489990234375,
+            "precio_alerta": 295.5299987792969,
             "fecha_inicio": "03/12/2026",
-            "fecha_hora": "18/12/2026 16:03:08",
-            "score": 98
+            "fecha_hora": "21/12/2026 09:32:46",
+            "score": 80
         },
         "CRWD": {
             "ticker": "CRWD",
@@ -305,13 +305,13 @@
         },
         "TSLA": {
             "ticker": "TSLA",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 408.94000244140625,
-            "precio_alerta": 393.3299865722656,
+            "precio_alerta": 400.80499267578125,
             "fecha_inicio": "04/12/2026",
-            "fecha_hora": "18/12/2026 21:36:59",
-            "score": 98
+            "fecha_hora": "21/12/2026 09:32:45",
+            "score": 85
         },
         "WMT": {
             "ticker": "WMT",
