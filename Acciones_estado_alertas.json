@@ -119,11 +119,11 @@
         "XOM": {
             "precio_inicio": 165.99000549316406,
             "fecha_inicio": "11/09/2026",
-            "fecha_hora": "16/12/2026 16:18:22",
-            "score": 95,
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
-            "precio_alerta": 146.89999389648438
+            "fecha_hora": "22/12/2026 09:33:29",
+            "score": 80,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
+            "precio_alerta": 157.9250030517578
         },
         "ASML": {
             "precio_inicio": 1591.47998046875,
