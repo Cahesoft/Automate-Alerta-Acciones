@@ -315,13 +315,13 @@
         },
         "WMT": {
             "ticker": "WMT",
-            "tipo_oportunidad": "COMPRA_EXPONENCIAL",
-            "nivel_prioridad": 2,
+            "tipo_oportunidad": "COMPRA_TEMPRANA",
+            "nivel_prioridad": 1,
             "precio_inicio": 126.37000274658203,
-            "precio_alerta": 121.77999877929688,
+            "precio_alerta": 124.58920288085938,
             "fecha_inicio": "07/12/2026",
-            "fecha_hora": "18/12/2026 16:03:09",
-            "score": 95
+            "fecha_hora": "24/12/2026 12:20:37",
+            "score": 85
         },
         "AAPL": {
             "ticker": "AAPL",
